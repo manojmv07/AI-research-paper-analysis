@@ -354,19 +354,19 @@ export default function HomePage() {
             <p className="text-sm md:text-base font-medium">
               Built with love by{' '}
               <span className="font-bold bg-gradient-to-r from-prism-600 to-accent-purple bg-clip-text text-transparent">
-                Mithun
+                Mithun R
               </span>
               {', '}
               <span className="font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                Damodar
+                Manoj M V
               </span>
               {', '}
               <span className="font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
-                Kaifulla
+                Veghana N Gowda
               </span>
               {' & '}
               <span className="font-bold bg-gradient-to-r from-pink-600 to-red-600 bg-clip-text text-transparent">
-                Ranjith
+                Damodar
               </span>
             </p>
           </div>

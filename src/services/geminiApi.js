@@ -1,5 +1,11 @@
 // AI API Configuration
-const AI_API_KEY = 'AIzaSyBaPW9f5Xpy3fh8YODCMQKQbNW99jKNjFQ';
+// Get API key from environment variable
+const AI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
+
+// Validate API key exists
+if (!AI_API_KEY) {
+  console.error('VITE_GEMINI_API_KEY is not set. Please create a .env file with your API key.');
+}
 
 // Get API key (simple, no rotation needed with single key)
 const getApiKey = () => AI_API_KEY;
